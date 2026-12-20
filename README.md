@@ -1,446 +1,254 @@
 # report-PIM
 
-LaTeX project for the preparation and version control of a scientific report on Polymers of Intrinsic Microporosity (PIMs).
+LaTeX source repository for a scientific report on Polymers of Intrinsic Microporosity (PIMs).
 
-This repository contains the LaTeX source files required to compile the report locally.
+This guide explains how to install LaTeX, clone the repository, compile the report, and use Git on **macOS and Windows**.
 
-## 1. Prerequisites
+> **Before compiling:** Replace `main.tex` in the commands below with the actual name of the project's main `.tex` file. The compilation engine may also need to change depending on the document preamble.
 
-This guide explains how to install and configure LaTeX on macOS using the Terminal.
+## 1. Requirements
 
-The required tools are:
+- Git and a GitHub account (access permission is needed if this repository is private)
+- A LaTeX distribution: **MacTeX** on macOS, **MiKTeX** on Windows
+- `latexmk` (included with MacTeX; available through MiKTeX)
+- Optional: Visual Studio Code with the **LaTeX Workshop** extension
 
-- Git: for version control and repository management.
-- Homebrew: for installing software on macOS.
-- MacTeX: a complete LaTeX distribution for macOS.
-- Visual Studio Code (optional): for editing LaTeX documents.
+## 2. macOS installation (Terminal)
 
-## 2. Install Homebrew
+### 2.1 Install Homebrew (if needed)
 
-Homebrew is a package manager for macOS.
-
-Check whether Homebrew is already installed:
+Check:
 
 ```bash
 brew --version
 ```
 
-If the command is not recognized, install Homebrew:
+If not installed:
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-After installation, configure Homebrew in your shell if required.
-
-For Apple Silicon Macs (M1, M2, M3, etc.):
+Follow the installer instructions to add `brew` to your shell PATH, then reopen Terminal. On Apple Silicon, the usual configuration is:
 
 ```bash
 echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 
-Verify the installation:
-
-```bash
-brew --version
-```
-
-## 3. Install Git
-
-Check whether Git is installed:
-
-```bash
-git --version
-```
-
-If Git is not installed, run:
+### 2.2 Install Git and MacTeX
 
 ```bash
 brew install git
+brew install --cask mactex
 ```
+
+MacTeX is a large download and requires several GB of disk space. Restart Terminal after installation.
 
 Verify:
 
 ```bash
 git --version
-```
-
-## 4. Install LaTeX
-
-MacTeX is a complete LaTeX distribution for macOS.
-
-It includes:
-
-- pdfLaTeX
-- XeLaTeX
-- LuaLaTeX
-- BibTeX
-- Biber
-- TeX Live packages
-- LaTeX utilities
-
-Install MacTeX using Homebrew:
-
-```bash
-brew install --cask mactex
-```
-
-**Note:** MacTeX is a large installation and requires several gigabytes of disk space.
-
-After installation, close and reopen the Terminal.
-
-Verify that LaTeX is available:
-
-```bash
 pdflatex --version
-```
-
-Check the LaTeX installation directory:
-
-```bash
-which pdflatex
-```
-
-If the command is not found, add the TeX binaries to your PATH:
-
-```bash
-export PATH="/Library/TeX/texbin:$PATH"
-```
-
-To make this configuration permanent:
-
-```bash
-echo 'export PATH="/Library/TeX/texbin:$PATH"' >> ~/.zprofile
-```
-
-Restart the Terminal and verify again:
-
-```bash
-pdflatex --version
-```
-
-## 5. Install latexmk
-
-`latexmk` automates the LaTeX compilation process.
-
-It can automatically run LaTeX multiple times and process bibliographies when required.
-
-Check whether it is installed:
-
-```bash
 latexmk -v
 ```
 
-MacTeX normally includes `latexmk`.
+If `pdflatex` is not found after installation:
 
-If the command is available, no additional installation is required.
+```bash
+export PATH="/Library/TeX/texbin:$PATH"
+echo 'export PATH="/Library/TeX/texbin:$PATH"' >> ~/.zprofile
+```
 
-## 6. Clone the GitHub repository
+## 3. Windows installation (PowerShell)
 
-Open the Terminal.
+Open **PowerShell**. If `winget` is available, install Git and MiKTeX:
 
-Navigate to the directory where you want to store the project:
+```powershell
+winget --version
+winget install --id Git.Git -e
+winget install --id MiKTeX.MiKTeX -e
+```
+
+Alternatively, use the official installers:
+
+- [Git for Windows](https://git-scm.com/downloads/win)
+- [MiKTeX](https://miktex.org/download)
+
+In MiKTeX Console, enable automatic installation of missing packages (preferably with confirmation), and check for updates. Close and reopen PowerShell after installation.
+
+Verify:
+
+```powershell
+git --version
+pdflatex --version
+latexmk -v
+```
+
+**Windows note:** `latexmk` may require a Perl interpreter. If MiKTeX reports that Perl is missing, install [Strawberry Perl](https://strawberryperl.com/) and reopen PowerShell, then retry `latexmk -v`.
+
+## 4. Clone the repository
+
+**macOS Terminal:**
 
 ```bash
 cd ~/Documents
-```
-
-Clone the repository:
-
-```bash
 git clone https://github.com/SimoneGnaccarini/report-PIM.git
-```
-
-Enter the project directory:
-
-```bash
 cd report-PIM
 ```
 
-Check the repository status:
+**Windows PowerShell:**
+
+```powershell
+cd "$HOME\Documents"
+git clone https://github.com/SimoneGnaccarini/report-PIM.git
+cd report-PIM
+```
+
+If the repository is private, authenticate with an account that has access. If your Windows Documents folder is redirected to OneDrive, choose another local working directory as appropriate.
+
+Verify:
 
 ```bash
 git status
 ```
 
-**Note:** If the repository is private, GitHub authentication and appropriate access permissions are required.
+## 5. Compile the report (both systems)
 
-## 7. Compile the LaTeX document
+From inside the project folder, find the main source file:
 
-Identify the main LaTeX file:
+**macOS:**
 
 ```bash
 ls *.tex
 ```
 
-Assuming the main docume*t is named `main.tex`, compile it *sing:
+**Windows PowerShell:**
 
-```bash
-pdflatex main.tex
-`*`
-
-For documents containing refere*ces and cross-references, it may b* necessary to compile multiple tim*s.
-
-The recommended method is to u*e `latexmk`:
-
-```bash
-latexmk -pdf*main.tex
+```powershell
+Get-ChildItem -Filter *.tex
 ```
 
-This automatically p*rforms the necessary compilation s*eps.
-
-The resulting PDF will be:
-
-*``text
-main.pdf
-```
-
-To open the g*nerated PDF on macOS:
+Assuming the entry point is `main.tex`, run:
 
 ```bash
-ope* main.pdf
+latexmk -pdf main.tex
 ```
 
-### Alternative com*ilation engines
+This runs pdfLaTeX and any needed additional passes for cross-references and supported bibliography workflows. To use other engines if required by the document:
 
-For XeLaTeX:
-
-```*ash
+```bash
 latexmk -xelatex main.tex
+latexmk -lualatex main.tex
 ```
-*For LuaLaTeX:
+
+Open the resulting PDF:
+
+**macOS:**
 
 ```bash
-latexmk -lu*latex main.tex
+open main.pdf
 ```
 
-The correct en*ine depends on the packages and co*figuration used by the document.
+**Windows PowerShell:**
 
-*# 8. Bibliography management
-
-If t*e document uses BibTeX or Biber, `*atexmk` can automatically manage b*bliography compilation.
-
-For a sta*dard pdfLaTeX workflow:
-
-```bash
-l*texmk -pdf main.tex
+```powershell
+Start-Process .\main.pdf
 ```
 
-For manua* compilation using BibTeX:
+### Bibliography
 
-```bas*
-pdflatex main.tex
-bibtex main
-pdf*atex main.tex
-pdflatex main.tex
-``*
+For projects configured with BibTeX or `biblatex`/Biber, `latexmk` generally invokes the appropriate tool based on the document and generated dependency files. Ensure `.bib` files are present. If bibliography processing fails, inspect the LaTeX log and check whether the project expects BibTeX or Biber.
 
-For projects using `biblatex` wi*h the Biber backend:
-
-```bash
-pdfl*tex main.tex
-biber main
-pdflatex m*in.tex
-pdflatex main.tex
-```
-
-Make*sure the bibliography file (for ex*mple, `references.bib`) is present*in the repository.
-
-## 9. Clean au*iliary files
-
-LaTeX generates temp*rary files during compilation.
-
-To*remove auxiliary files while prese*ving the PDF:
+### Clean generated files
 
 ```bash
 latexmk -c
-*``
-
-To remove auxiliary files and *enerated PDFs:
-
-```bash
-latexmk -C*```
-
-Use the second command carefu*ly, as it removes generated output*files.
-
-## 10. Install Visual Stud*o Code (optional)
-
-Visual Studio C*de can be used as a LaTeX editor.
-*Install it using Homebrew:
-
-```bas*
-brew install --cask visual-studio*code
 ```
 
-Open the project in VS C*de:
+This removes most auxiliary files while retaining the PDF. To remove generated PDFs as well:
 
 ```bash
+latexmk -C
+```
+
+## 6. Optional: VS Code and LaTeX Workshop
+
+Install [Visual Studio Code](https://code.visualstudio.com/) and the **LaTeX Workshop** extension (`James-Yu.latex-workshop`). If the `code` command is available in your terminal:
+
+```bash
+code --install-extension James-Yu.latex-workshop
 code .
 ```
 
-If the `c*de` command is unavailable, open V* Code and use the Command Palette *o select:
+On macOS, enable the `code` command using the VS Code Command Palette: **Shell Command: Install 'code' command in PATH**. On Windows, reopen PowerShell after installation if `code` is not recognized.
 
-`Shell Command: Install*'code' command in PATH`
+## 7. Git workflow (both systems)
 
-### Recom*ended extension
-
-Install the LaTeX*Workshop extension:
+Get the latest changes before editing:
 
 ```bash
-code *-install-extension James-Yu.latex-*orkshop
+git pull origin main
 ```
 
-LaTeX Workshop provid*s:
-
-- Syntax highlighting
-- Automa*ic compilation
-- PDF preview
-- Err*r detection
-- LaTeX autocompletion*- Forward and inverse search
-
-## 1*. Update the local repository
-
-To *ownload the latest changes from Gi*Hub:
+Review modifications:
 
 ```bash
-git pull origin main*```
-
-Check the current status:
-
-``*bash
 git status
+git diff
 ```
 
-## 12. Save a*d upload modifications*
-After modifying the LaTeX source *iles, check the changes:
+Save and upload your changes:
 
 ```bash
-*it status
+git add README.md
+git commit -m "Update documentation"
+git push origin main
 ```
 
-Stage the modified *iles:
+For other files, stage the relevant paths, or use `git add .` after reviewing `git status` and confirming no generated PDFs, temporary files, credentials, or sensitive data will be committed.
+
+### Version tags
+
+After committing the desired state, create and publish an annotated tag:
 
 ```bash
-git add .
+git tag -a v1.0.0 -m "First stable version"
+git push origin v1.0.0
 ```
 
-Crea*e a commit:
+**Do not run this again if `v1.0.0` already exists.** For subsequent versions, choose a new tag such as `v1.0.1` or `v1.1.0`.
+
+Inspect tags and history:
 
 ```bash
-git commit -m*"Updated LaTeX report"
+git tag -l
+git log --oneline --decorate -10
 ```
 
-Upload*the changes to GitHub:
+A Git tag identifies a particular commit. A GitHub Release is optional and can be created separately from the repository's **Releases** page.
 
-```bash
-gi* push origin main
-```
+## 8. Troubleshooting
 
-## 13. Vers*on management
+| Problem | Suggested check |
+| --- | --- |
+| `pdflatex` not found | Restart the terminal; confirm MacTeX/MiKTeX is installed and its binaries are on PATH. |
+| `latexmk` not found | Check the TeX installation and package availability. |
+| Perl missing on Windows | Install Strawberry Perl, reopen PowerShell, retry. |
+| Missing LaTeX package | Update MiKTeX or TeX Live and install the required package through its package manager. |
+| Compilation error | Run `latexmk -pdf -file-line-error -halt-on-error main.tex` and inspect the first error. |
+| GitHub authentication error | Confirm access to the repository; use Git Credential Manager or `gh auth login` if GitHub CLI is installed. |
+| `main.tex` not found | Locate the actual main `.tex` file and substitute its name. |
 
-Git tags can be use* to identify specific versions of *he report.
+## 9. Useful references
 
-Create a version*tag:
-
-```bash
-git tag -a v1.0.0 -m*"First version of the report"
-```
-*Upload the tag:
-
-```bash
-git push *rigin v1.0.0
-```
-
-List available v*rsions:
-
-```bash
-git tag
-```
-
-View*the commit history:
-
-```bash
-git l*g --oneline --decorate --graph --a*l
-```
-
-## 14. Troubleshooting
-
-###*pdflatex: command not found
-
-Check*whether MacTeX is installed:
-
-```b*sh
-ls /Library/TeX/texbin
-```
-
-If *he directory exists, configure the*PATH:
-
-```bash
-export PATH="/Libra*y/TeX/texbin:$PATH"
-```
-
-### Missi*g LaTeX packages
-
-MacTeX includes *ost commonly used LaTeX packages.
-*If a package is missing, first upd*te*the TeX Live package manager:
-
-```*ash
-sudo tlmgr update --self
-```
-
-*hen install the missing package:
-
-*``bash
-sudo tlmgr install PACKAGE_*AME
-```
-
-Replace `PACKAGE_NAME` wi*h the required TeX Live package na*e.
-
-### Compilation errors
-
-Run:
-
-*``bash
-latexmk -pdf -file-line-err*r -halt-on-error main.tex
-```
-
-Thi* provides more detailed error mess*ges.
-
-### Git authentication error*
-
-If GitHub authentication is requ*red, GitHub CLI can be used:
-
-```b*sh
-gh auth login
-```
-
-If GitHub CL* is not installed:
-
-```bash
-brew i*stall gh
-```
-
-## 15. Useful comman*s
-
-| Command | Description |
-|----*----|-------------|
-| `git status`*| Check repository status |
-| `git*pull origin main` | Download the l*test changes |
-| `git add .` | Sta*e modifications |
-| `git commit -m*"message"` | Create a commit |
-| `*it push origin main` | Upload comm*ts |
-| `git tag` | List available *ersions |
-| `pdflatex main.tex` | *ompile using pdfLaTeX |
-| `latexmk*-pdf main.tex` | Automatically com*ile the document |
-| `latexmk -c` * Remove auxiliary files |
-| `open *ain.pdf` | Open the generated PDF *
-| `code .` | Open the project in *S Code |
+- [MacTeX](https://www.tug.org/mactex/)
+- [MiKTeX](https://miktex.org/)
+- [Git documentation](https://git-scm.com/doc)
+- [GitHub documentation](https://docs.github.com/)
+- [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop)
 
 ## Author
 
-**Simone Gnac*arini**
-
+**Simone Gnaccarini**  
 University of Bologna
-
-Ph* Research Project
