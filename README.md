@@ -4,11 +4,9 @@ LaTeX source repository for a scientific report on Polymers of Intrinsic Micropo
 
 This guide explains how to install LaTeX, clone the repository, compile the report, and use Git on **macOS and Windows**.
 
-> **Before compiling:** Replace `main.tex` in the commands below with the actual name of the project's main `.tex` file. The compilation engine may also need to change depending on the document preamble.
-
 ## 1. Requirements
 
-- Git and a GitHub account (access permission is needed if this repository is private)
+- Git and a GitHub account
 - A LaTeX distribution: **MacTeX** on macOS, **MiKTeX** on Windows
 - `latexmk` (included with MacTeX; available through MiKTeX)
 - Optional: Visual Studio Code with the **LaTeX Workshop** extension

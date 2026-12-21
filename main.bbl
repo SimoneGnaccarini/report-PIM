@@ -1,0 +1,22 @@
+\begin{thebibliography}{1}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{Yang_highly_conductive_AEM_from_PIM_TB_base_polymer}
+Z.~Yang, R.~Guo, R.~Malpass-Evans, M.~Carta, N.~B. McKeown, M.~D. Guiver,
+  L.~Wu, T.~Xu,
+  \href{https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201605916}{Highly
+  conductive anion-exchange membranes from microporous tröger's base
+  polymers}, Angewandte Chemie International Edition 55~(38) (2016)
+  11499--11502.
+\newblock \href
+  {http://arxiv.org/abs/https://onlinelibrary.wiley.com/doi/pdf/10.1002/anie.201605916}
+  {\path{arXiv:https://onlinelibrary.wiley.com/doi/pdf/10.1002/anie.201605916}},
+  \href {https://doi.org/https://doi.org/10.1002/anie.201605916}
+  {\path{doi:https://doi.org/10.1002/anie.201605916}}.
+\newline\urlprefix\url{https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201605916}
+
+\end{thebibliography}

@@ -1,4 +1,4 @@
-\documentclass[3p,11pt]{elsarticle} 
+\documentclass[3p,11pt,number]{elsarticle} 
 
 \usepackage{amssymb} 
 \usepackage{amsmath} 
@@ -21,15 +21,14 @@
 
 \begin{document} 
 
-\begin{frontmatter}{
+\begin{frontmatter}
     \title{ 
-        {\Huge \bfseries Research Stay Report}\\[1em] {
-        \Large Amine-Based Polymer Coatings for \texorpdfstring{\ce{CO2}}{CO2} Reduction Applications} 
+        {\Huge \bfseries Report di tirocinio}\\[1em] {
+        \Large Proprietà di trasporto di \ce{CO2} e \ce{H2O} in PIM Tr\"{o}ger's base per applicazioni Moisture Swing DAC} 
         }
-    \author{Simone Gnaccarini} 
-}
-    \affiliation{organization={Università di Bologna}, city={Bologna}, country={Italia} 
-    }
+        \author{Simone Gnaccarini}
+        \author{Gabriele Guidi}
+    \affiliation{organization={Alma Mater Studiorum, Università di Bologna, DICAM}, city={Bologna}, country={Italia}}
 
 \begin{abstract}
 
@@ -45,9 +44,7 @@
 \clearpage 
 
 
-\section{Materials and Methods}
-
-%Two amine-containing polymer coatings, poly(allylamine) (PAA) and polyethyleneimine (PEI), were investigated for their potential application in electrochemical \ce{CO2} reduction. These polymers were selected because their amine functional groups can interact with \ce{CO2} and may influence its local availability and activation near the electrode surface. The study focused primarily on the electrochemical characterization of polymer-coated gold electrodes by cyclic voltammetry (CV). Measurements were performed under different electrolyte and gas-phase conditions to evaluate the effect of the polymer coating and \ce{CO2} availability on the electrochemical response. Nuclear magnetic resonance (NMR) spectroscopy was also employed to investigate the interaction between the polymers and \ce{CO2}, with particular attention to the possible formation of carbamate species.
+\section{Introduzione}
 
 
 
@@ -69,193 +66,106 @@
 
 
 
-\subsection{Electrode preparation}
+\section{Materiali e Metodi}
 
-%Gold rotating disk electrodes were used as substrates for deposition of the polymer coatings. Before polymer deposition, the electrodes were cleaned by manual polishing with diamond slurries of decreasing particle size: 3, 1, and 0.25~$\mu$m. Each polishing step was performed for 2~min, and the electrodes were thoroughly rinsed with Milli-Q water after each step. Manual polishing was followed by an electrochemical polishing procedure aimed at cleaning and conditioning the gold surface and improving the reproducibility of the subsequent electrochemical measurements. The electropolishing procedure was performed in a three-electrode electrochemical cell containing a 0.1~M sulfuric acid solution. The gold rotating disk electrode was used as the working electrode, a gold wire was used as the counter electrode, and a reference electrode was used to control the applied potential. No gas was supplied to either the liquid or gas phase during the electropolishing procedure. The electropolishing protocol consisted of four consecutive programs:
+\subsection{Materiale}
 
-\begin{itemize} 
-    \item \textbf{Program 1:} chronoamperometry at $E = 0.05$~V for 15~s, with a data acquisition interval of 0.1~s. 
-    \item \textbf{Program 2:} cyclic voltammetry between 0.05 and 1.75~V, starting from 0.05~V, at a scan rate of 1~V\,s$^{-1}$ for 200 cycles. 
-    \item \textbf{Program 3:} chronoamperometry at $E = 0.05$~V for 15~s, with a data acquisition interval of 0.1~s. 
-    \item \textbf{Program 4:} cyclic voltammetry between 0.05 and 1.75~V, starting from 0.05~V, at a scan rate of 50~mV\,s$^{-1}$ for 9 cycles. 
-\end{itemize}
-
-%Program~2 represented the main electropolishing step. The repeated potential cycling promoted electrochemical cleaning and conditioning of the gold surface. The chronoamperometric steps performed before and after the main electropolishing program were included to establish reproducible initial conditions. In particular, Program~3 returned the electrode to a defined potential before the lower-scan-rate CV measurements. Program~4 was used to determine the electrochemically active surface area (ECSA) of the bare gold electrode. The lower scan rate provided a well-resolved gold oxide reduction peak suitable for charge integration. After completion of the electropolishing procedure, the electrodes were thoroughly rinsed with Milli-Q water.
-
-%Following electropolishing, the polymer coatings were deposited onto the gold surfaces. Four electrodes, identified as RDE1, RDE2, RDE3, and one unlabelled electrode, were used for each set of experiments. Two electrodes were coated with PAA and two were coated with PEI to provide replicate measurements for each polymer. Separate PAA and PEI solutions were prepared at a polymer concentration of 1.5~mg\,mL$^{-1}$. A third solution containing the crosslinker was prepared at the same concentration of 1.5~mg\,mL$^{-1}$. Each polymer solution was mixed with the crosslinker solution in equal volumetric proportions. A 5~$\mu$L solution of the resulting mixture was then deposited onto the gold electrode surface by drop casting. The coated electrodes were stored overnight in a refrigerator to allow the polymer films to dry and stabilize before electrochemical testing.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\subsection{Cyclic Voltammetry (CV) Measurements}
-
-%Two electrodes were prepared for each polymer coating to provide experimental reproducibility. The electrochemical measurements were conducted in a three-electrode cell, using the polymer-coated gold rotating disk electrode as the working electrode, a gold wire as the counter electrode, and a reference electrode. All electrodes were immersed in the selected electrolyte solution. Each electrochemical experiment consisted of an initial resistance measurement for ohmic-drop compensation, followed by four cyclic voltammetry programs:
+In questa sezione descriviamo la preparazione del polimero. Inseriamo informazioni anche sulle proprietà fisiche del polimero, citando direttamente il paper originale, "come riportato da Yang et al.~\cite{Yang_highly_conductive_AEM_from_PIM_TB_base_polymer}" (E NON SOLO!! CITANDO ANCHE ALTRI PAPER!).
 
 \begin{itemize} 
-    \item \textbf{Program 1:} potentiostatic electrochemical impedance spectroscopy (PEIS) for iR compensation, performed at 100~kHz using a perturbation amplitude of 20~mV. Software compensation was subsequently applied at a level of 85\%. 
-    \item \textbf{Program 2:} cyclic voltammetry from an initial potential of $-0.05$~V to a lower vertex potential of $-0.50$~V and an upper vertex potential of 0~V vs.\ the reference electrode. The scan rate was 10~mV\,s$^{-1}$, and two cycles were recorded without electrode rotation. 
-    \item \textbf{Program 3:} cyclic voltammetry from an initial potential of $-0.05$~V to a lower vertex potential of $-1.00$~V and an upper vertex potential of 0~V vs.\ the reference electrode. The scan rate was 10~mV\,s$^{-1}$, and two cycles were recorded without electrode rotation. 
-    \item \textbf{Program 4:} cyclic voltammetry from an initial potential of $-0.05$~V to a lower vertex potential of $-0.50$~V and an upper vertex potential of 0~V vs.\ the reference electrode. The scan rate was 10~mV\,s$^{-1}$, and two cycles were recorded at an electrode rotation rate of 2000~rpm. 
-    \item \textbf{Program 5:} cyclic voltammetry from an initial potential of $-0.05$~V to a lower vertex potential of $-1.00$~V and an upper vertex potential of 0~V vs.\ the reference electrode. The scan rate was 10~mV\,s$^{-1}$, and two cycles were recorded at an electrode rotation rate of 2000~rpm. 
+    \item \textbf{Fase 1:} Calibrazione volumi impianto
+    \item \textbf{Fase 2:} Test \ce{CO2} con PIM
+    \item \textbf{Fase 3:} Test \ce{H2O} con PIM
 \end{itemize}
 
-%The initial high-frequency PEIS measurement was used to estimate the uncompensated resistance of the electrochemical cell. An 85\% software-based iR correction was then applied to reduce the effect of the ohmic potential drop during the subsequent voltammetric measurements. Programs~2 and~3 were performed under stationary-electrode conditions, whereas Programs~4 and~5 were performed at 2000~rpm to enhance mass transport toward the electrode surface. Programs~2 and~4 covered the narrower potential window down to $-0.50$~V, while Programs~3 and~5 extended the limit to $-1.00$~V. Repeating the two potential windows under stationary and rotating conditions allowed the influence of mass transport on the measured electrochemical response to be evaluated.
+\begin{enumerate} 
+    \item \textbf{Fase 1:} Calibrazione volumi impianto
+    \item \textbf{Fase 2:} Test \ce{CO2} con PIM
+    \item \textbf{Fase 3:} Test \ce{H2O} con PIM
+\end{enumerate}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\subsection{Electrolytes and Gas Conditions}
-
-%Two aqueous electrolytes were investigated. The first was a 0.1~M potassium phosphate buffer, initially prepared at pH~8 and adjusted to a final pH of 7.2 using \ce{KH2PO4}. The second was an acidic electrolyte containing 0.1~M potassium perchlorate (\ce{KClO4}), acidified with perchloric acid (\ce{HClO4}) to a final pH of 3. The electrochemical measurements were performed under either argon or carbon dioxide. Before each experiment, gas was supplied to both the liquid phase and the gas phase of the electrochemical cell. The electrolyte was bubbled for at least 20~min before the electrochemical measurement to remove dissolved air and approach equilibrium with the selected gas phase. Argon was used to remove dissolved \ce{O2} and provide a control atmosphere without \ce{CO2}. Removing \ce{O2} was important because \ce{O2} reduction to water on the gold electrode could interfere with interpretation of the \ce{CO2} reduction response. Carbon dioxide bubbling was used to saturate the electrolyte with \ce{CO2} and make the reactant available for electrochemical reduction to \ce{CO} at the electrode surface. The phosphate buffer was tested under \ce{CO2}, whereas the acidic \ce{KClO4}/\ce{HClO4} electrolyte was investigated under both \ce{Ar} and \ce{CO2}. Comparison of the \ce{Ar} and \ce{CO2} measurements was used to distinguish changes associated with the presence of \ce{CO2} from the background electrochemical response of the electrolyte, electrode, and polymer coating.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\subsection{Electrochemically Active Surface Area Measurements}
-
-%The electrochemically active surface area (ECSA) was determined from the charge associated with gold oxide reduction. ECSA measurements were conducted at two stages: 
-
-\begin{itemize} 
-    \item after polishing and electropolishing of the bare gold electrode, before polymer deposition; 
-    \item after completion of the electrochemical tests on the polymer-coated electrode. 
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Fase 1:} Calibrazione volumi impianto
+    \item \textbf{Fase 2:} Test \ce{CO2} con PIM
+    \item \textbf{Fase 3:} Test \ce{H2O} con PIM
 \end{itemize}
 
-%This procedure allowed the electrochemically accessible gold surface before polymer casting to be compared with the accessible surface remaining after polymer deposition and electrochemical testing. The ECSA was calculated by integrating the gold oxide reduction peak recorded during the cathodic sweep and normalizing the resulting charge by a reference charge density of 386~$\mu$C\,cm$^{-2}$ for gold oxide reduction in sulfuric acid. The calculated ECSA values were subsequently used to normalize the measured currents and express the voltammetric results as ECSA-normalized current densities. This normalization facilitated comparison among electrodes with different electrochemically accessible gold surface areas.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\section{Discussion}
-
-\subsection{ECSA calculation}
+La formula chimica del PIM è: 
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=0.8\textwidth]{IMAGE/01_CV_calcolo_area_plot.png}
-    \caption{Representative cyclic voltammograms used for ECSA determination for the RDE1 gold electrode coated with PAA and tested in phosphate buffer under \ce{CO2}. The fixed integration boundaries define the potential interval used for integration of the gold oxide reduction peak.}
-    \label{fig:calcolo_ECSA}
+    \includegraphics[width=0.8\textwidth]{IMAGE/01_chemical_formula.png}
+    \caption{Qua ci va la descrizione dell'immagine. Formula chimica del PIM, adattata da Yang et al.~\cite{Yang_highly_conductive_AEM_from_PIM_TB_base_polymer} (Quando si prende una figura da un'altro paper, bisogna sempre citare il paper da cui si è presa la figura e scrivere "adattata da..." per una questione di diritti sull'immagine.)}
+    \label{fig:PIM_chemical_structure}
 \end{figure}
 
-%Figure~\ref{fig:calcolo_ECSA} shows a representative cyclic voltammogram used for ECSA determination. The example corresponds to the RDE1 electrode coated with PAA and tested in phosphate buffer under \ce{CO2}. The integration boundaries used to identify the gold oxide reduction region are also indicated.
+Inoltre, si può anche citare la figura nel testo principale, per esempio: Come illustrato in Figura~\ref{fig:PIM_chemical_structure}, il polimero presenta una struttura molecolare basata sulla base di Tr\"{o}ger.
 
-%The electrochemically active surface area was estimated by integrating the gold oxide reduction peak observed during the cathodic sweep of the cyclic voltammogram. A linear baseline was defined between two fixed potential boundaries, and the baseline-corrected cathodic current was integrated within this potential interval. The gold oxide reduction charge is generally defined as:
 
-\begin{equation} 
-    Q = \int I_{\mathrm{red}} \, dt, 
-\end{equation} 
 
-%where $I_{\mathrm{red}}$ is the baseline-corrected current attributed to gold oxide reduction. Since the cyclic voltammograms were acquired at a constant scan rate, $\nu = dE/dt$, the charge can be expressed as:
 
-\begin{equation} 
-    Q = \frac{1}{\nu} \int_{E_{\mathrm{left}}}^{E_{\mathrm{right}}} I_{\mathrm{red}}(E)\, dE, 
-\end{equation} 
 
-%where $\nu$ is the scan rate and $E_{\mathrm{left}}$ and $E_{\mathrm{right}}$ are the integration boundaries. The electrochemically active surface area was then determined from:
 
-\begin{equation} 
-    \mathrm{ECSA} = \frac{Q}{Q_{\mathrm{ref}}}, 
-\end{equation} 
 
-%where $Q_{ref} = 386 \mu C \, cm^{-2}$ is the characteristic charge density associated with the reduction of a monolayer of gold oxide in sulphuric acid. This procedure provides an estimate of the electrochemically accessible gold surface participating in the reaction. 
 
-%For each measurement, the final ECSA value was calculated as the mean of the values obtained from the last three voltammetric cycles. This criterion was adopted because the CV profiles showed an evolution during consecutive scans. Averaging the last three cycles reduced the influence of cycle-to-cycle variability and provided a more robust estimate of the ECSA. The selection of the integration boundaries represents an important source of methodological variability because the calculated charge depends on the potential interval assigned to the gold oxide reduction peak. The boundaries were selected to encompass the reduction peak while minimizing contributions from adjacent background and non-faradaic currents. Once selected for a given group of comparable measurements, the same potential limits were applied consistently to all corresponding datasets. This approach standardized the integration procedure and improved the comparability of the calculated ECSA values.
 
-%The ECSA of each electrode was measured before polymer deposition and again after completion of the CV measurements. Comparing the two values provided an estimate of the fraction of the gold surface that remained electrochemically accessible after formation of the polymer coating and exposure to the electrochemical testing conditions. The normalized accessible surface was calculated as:
 
-\begin{equation} 
-    \% ECSA_{retained} = \frac{ECSA_{coated}} {ECSA}_{bare \, gold} \times 100, 
-    \label{eq:ecsa_retention} 
+
+
+
+
+
+
+
+
+\subsection{Assorbimento gas}
+
+In questa sezione si descrive l'apparato sperimentale e le equazioni utilizzate per il calcolo delle proprietà di trasporto. 
+
+Un esempio di equazione da utilizzare potrebbe essere: 
+
+Il dual model sorption viene rappresentato come: 
+
+\begin{equation}
+    c = k_D p + \frac{C'_H b p}{1 + bp}
+    \label{eq:dual_mode_sorption}
 \end{equation}
 
-%where $ECSA_{bare \, gold}$ is the ECSA measured for the bare gold electrode before polymer casting and $ECSA_{coated}$ is the ECSA measured after polymer casting and completion of the CV experiments.
+Invece, il modello di solubilità-diffusività è descritto come: 
+
+\begin{equation}
+    P = S \cdot D
+    \label{eq:solubility_diffusivity}
+\end{equation}
+
+Come è mostrato in Equazione~\eqref{eq:dual_mode_sorption}, il modello dual model sorption...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Risultati}
+
+\subsection{Proprietà di trasporto della \ce{CO2}}
+
+Si può generare anche una figura doppia, nel caso in cui le immagini siano tante per fare ordine:
 
 \begin{figure}[!htbp]
     \centering 
     \begin{subfigure}{0.49\textwidth} 
         \centering 
-        \includegraphics[width=\linewidth]{IMAGE/02_ECSA_comparison_fosfato.png} 
+        \includegraphics[width=\linewidth]{IMAGE/02_solubility_PIM.png} 
         \caption{}%\textbf{(a)}} 
     \end{subfigure} 
         
@@ -263,224 +173,80 @@
         
     \begin{subfigure}{0.49\textwidth} 
         \centering 
-        \includegraphics[width=\linewidth]{IMAGE/03_ECSA_comparison_fosfato.png} 
+        \includegraphics[width=\linewidth]{IMAGE/03_diffusivity_PIM.png} 
         \caption{}%\textbf{(b)}} 
     \end{subfigure} 
-    \caption{Comparison of the ECSA values measured before polymer casting and after CV testing for the PAA- and PEI-coated gold electrodes tested in phosphate buffer under \ce{CO2}. Panel \textbf{(a)} reports the absolute ECSA values, whereas panel \textbf{(b)} reports the percentage decrease of active area after the polymer coating.}
-    \label{fig:ECSA_comparison_fosfato} 
+    \caption{Descrizione delle 2 immagini. Si possono aggiungere quante immagini uno vuole, basta copiare ed incollare il blocco subfigure. Panello \textbf{(a)} riporta le isoterme di solubilità per la \ce{CO2}, mentre il pannello \textbf{(b)} riporta i coefficienti di diffusività sempre per la \ce{CO2}.}
+    \label{fig:trasporto_PIM_CO2} 
 \end{figure}
 
-\begin{figure}[!htbp]
-    \centering 
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/04_ECSA_comparison_cloruro.png} 
-        \caption{}%\textbf{(a)}} 
-    \end{subfigure} 
+Quandosi cita, si può solo citare le 2 figure insieme: Come illustrato in Figura~\ref{fig:trasporto_PIM_CO2} pannello \textbf{(a)}
 
-    \hfill 
-    
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/05_ECSA_comparison_cloruro.png} 
-        \caption{}%\textbf{(b)}} 
-    \end{subfigure} 
-    \caption{Comparison of the ECSA values measured before polymer casting and after CV testing for the PAA- and PEI-coated gold electrodes tested in the acidic cloride buffer electrolyte under \ce{Ar} and \ce{CO2}. Panel \textbf{(a)} reports the absolute ECSA values, whereas panel \textbf{(b)} reports the percentage decrease of active area after the polymer coating.} 
-    \label{fig:ECSA_comparison_cloruro} 
-\end{figure}
-
-%Figures~\ref{fig:ECSA_comparison_fosfato} and \ref{fig:ECSA_comparison_cloruro} compare the ECSA values measured before polymer casting with those obtained after CV testing in the two electrolyte systems. The absolute values are displayed in panel \textbf{(a)} for both Figures~\ref{fig:ECSA_comparison_fosfato} and \ref{fig:ECSA_comparison_cloruro}, whereas panel \textbf{(b)} in both Figures show the fraction of electrochemically accessible surface remaining after polymer deposition and testing.
-
-%The ECSA values calculated for the investigated electrodes were within the approximate range of 0.1--0.5~cm$^{2}$. A general decrease in ECSA was observed after polymer deposition and electrochemical testing, indicating that part of the gold surface was no longer electrochemically accessible. This decrease is consistent with partial coverage or blocking of the gold surface by the polymer film. Across the investigated measurements, PAA-coated electrodes exhibited an approximate average decrease in ECSA of 25\% relative to the corresponding bare-gold values. The PEI-coated electrodes exhibited a larger approximate decrease of 40\%. These results indicate that, under the investigated preparation and testing conditions, PEI produced a greater reduction in the electrochemically accessible gold area than PAA. 
-
-The ECSA-normalized current density was calculated as 
-\begin{equation} 
-    j_{\mathrm{ECSA}}(E) = \frac{I(E)}{\mathrm{ECSA}}, 
-    \label{eq:normalized_current} 
-\end{equation} 
-
-%where $I(E)$ is the measured current at a given potential. This normalization was used in the subsequent analysis to compare the electrochemical responses of electrodes having different accessible gold surface areas.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\subsection{Cyclic Voltimetry Results}
-
-%The cyclic voltammetry results were analyzed by comparing the ECSA-normalized current densities measured for the PAA- and PEI-coated electrodes. The effects of electrolyte composition, gas atmosphere, V domain, and electrode rotation were considered separately. 
-
-\subsubsection{Effect of the Rotation}
-
-\begin{figure}[!htbp]
-    \centering 
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/06_CV_PAA_highV_noROT_vs_ROT_fosfate_CO2.png} 
-        \caption{}%\textbf{(a)}} 
-    \end{subfigure} 
-
-    \hfill 
-    
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/07_CV_PEI_highV_noROT_vs_ROT_fosfate_CO2.png} 
-        \caption{}%\textbf{(b)}} 
-    \end{subfigure} 
-    \caption{Comparison of cyclic voltammograms recorded in the extended potential window, from 0 to $-1.0$~V, under stationary conditions and at 2000~rpm. The measurements were performed in phosphate buffer electrolyte solution at pH~7.2 under \ce{CO2} bubbling. Current densities were normalized by the corresponding ECSA values calculated after the CV test, three cycles are reported for each electrode, with increasing color intensity from the first to the third cycle. Panel \textbf{(a)} shows the results for the PAA-coated electrodes, whereas panel \textbf{(b)} shows the results for the PEI-coated electrodes.
-    } 
-    \label{fig:CV_highV_noRT_vs_ROT_fosfato_CO2} 
-\end{figure}
-
-%The effect of electrode rotation was evaluated by comparing cyclic voltammograms recorded under stationary conditions and at a rotation rate of 2000~rpm. Figure~\ref{fig:CV_highV_noRT_vs_ROT_fosfato_CO2} presents the results obtained in phosphate buffer electrolyte solution at pH~7.2 under \ce{CO2}. The current densities were normalized by the ECSA measured for the corresponding polymer-coated electrode after the electrochemical tests. Figure~\ref{fig:CV_highV_noRT_vs_ROT_fosfato_CO2} shows that electrode rotation had a pronounced effect on the measured cathodic current density in the phosphate-buffer electrolyte. In particular, the voltammograms recorded at 2000~rpm exhibited larger cathodic current densities at increasingly negative potentials than those recorded under stationary conditions. This difference indicates that the measured electrochemical response was strongly influenced by mass transport. 
-
-%The voltammograms recorded without rotation also exhibited irregular and poorly reproducible features. One possible explanation is the accumulation of gas bubbles at the electrode surface, which were seen during the experiments. Such bubbles could obstruct contact between the electrolyte and the electrode, reducing the electrochemically available interfacial area. This interpretation is consistent with the smoother and more reproducible profiles observed under rotating conditions. Rotation of the electrode can facilitate the removal of gas bubbles from the electrode surface and produce a thinner diffusion layer. Consequently, mass transport of reactants and reaction products are enhanced. 
-
-%The PEI-coated electrodes generally exhibited larger ECSA-normalized cathodic current densities than the PAA-coated electrodes, particularly at the most negative potentials. The measured cathodic current may contain contributions from \ce{CO2} reduction, hydrogen evolution, capacitive charging, and other interfacial processes. Product identification measurements would be required to determine the contribution specifically associated with \ce{CO2} reduction. 
-
-%The comparison must also be interpreted in the context of ECSA normalization. Because the PEI-coated electrodes retained a smaller electrochemically accessible gold area than the PAA-coated electrodes, division by the smaller post-test ECSA may produces a larger current density for a given measured current. The corresponding comparisons obtained in the narrower potential window, from 0 to $-0.5$~V, are not reported in the main text because only minor differences were observed between the stationary and rotating conditions. This suggests that the influence of rotation became appreciable primarily at the more negative potentials included in the extended potential window.
-
-\begin{figure}[!htbp]
-    \centering 
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/08_CV_PAA_highV_noROT_vs_ROT_cloride_Ar.png} 
-        \caption{}%\textbf{(a)}} 
-    \end{subfigure} 
-
-    \hfill 
-    
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/09_CV_PEI_highV_noROT_vs_ROT_cloride_Ar.png} 
-        \caption{}%\textbf{(b)}} 
-    \end{subfigure} 
-    \caption{Comparison of cyclic voltammograms recorded in the extended potential window, from 0 to $-1.0$~V, under stationary conditions and at 2000~rpm. The measurements were performed in the acidic cloride buffer electrolyte solution at pH~3 under \ce{Ar}. Current densities were normalized by the ECSA values calculated after the CV test, three cycles are reported for each electrode, with increasing color intensity from the first to the third cycle. Panel \textbf{(a)} shows the results for the PAA-coated electrodes, whereas panel \textbf{(b)} shows the results for the PEI-coated electrodes.
-    } 
-    \label{fig:CV_highV_noRT_vs_ROT_cloride_Ar} 
-\end{figure}
-
-%Figure~\ref{fig:CV_highV_noRT_vs_ROT_cloride_Ar} presents the cyclic voltammograms obtained in the acidic cloride buffer electrolyte solution at pH~3 under \ce{Ar}. The \ce{Ar} atmosphere was used to avoid \ce{O2} to reach the electrode surface and to provide a background measurement in the absence of \ce{CO2}. The voltammograms shown in Figure~\ref{fig:CV_highV_noRT_vs_ROT_cloride_Ar} exhibited lower cathodic current densities than those measured in phosphate buffer under \ce{CO2}. Rotation at 2000~rpm also increased the magnitude of the cathodic current in the acidic perchlorate electrolyte under \ce{Ar}, indicating that mass transport influenced the electrochemical response even in the absence of \ce{CO2}. Because no \ce{CO2} was supplied in these experiments, the cathodic current observed under \ce{Ar} represents a background response that may include hydrogen evolution and other electrode or polymer-related processes. 
-
-\begin{figure}[!htbp]
-    \centering 
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/10_CV_PAA_highV_noROT_vs_ROT_cloride_CO2.png} 
-        \caption{}%\textbf{(a)}} 
-    \end{subfigure} 
-
-    \hfill 
-    
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/11_CV_PEI_highV_noROT_vs_ROT_cloride_CO2.png} 
-        \caption{}%\textbf{(b)}} 
-    \end{subfigure} 
-    \caption{Comparison of cyclic voltammograms recorded in the extended potential window, from 0 to $-1.0$~V, under stationary conditions and at 2000~rpm. The measurements were performed in the acidic cloride buffer electrolyte solution at pH~3 under \ce{CO2}. Current densities were normalized by the ECSA values calculated after the CV test, three cycles are reported for each electrode, with increasing color intensity from the first to the third cycle. Panel \textbf{(a)} shows the results for the PAA-coated electrodes, whereas panel \textbf{(b)} shows the results for the PEI-coated electrodes.
-    } 
-    \label{fig:CV_highV_noRT_vs_ROT_cloride_CO2} 
-\end{figure}
-
-%Figure~\ref{fig:CV_highV_noRT_vs_ROT_cloride_CO2} presents the corresponding measurements performed in the acidic cloride buffer electrolyte solution at pH~3 under \ce{CO2}. The voltammograms shown in Figure~\ref{fig:CV_highV_noRT_vs_ROT_cloride_CO2} confirm that electrode rotation affected the cathodic response in the acidic perchlorate electrolyte under \ce{CO2}. As observed for the other experimental conditions, rotation at 2000~rpm increased the magnitude of the cathodic current and produced smoother voltammetric profiles. Comparison of Figures~\ref{fig:CV_highV_noRT_vs_ROT_cloride_Ar} and \ref{fig:CV_highV_noRT_vs_ROT_cloride_CO2} can be used to evaluate the effect of introducing \ce{CO2} while maintaining the same supporting electrolyte and pH. Across the investigated conditions, the PEI-coated electrodes generally exhibited larger current densities than the PAA-coated electrodes. The larger normalized current density may arise from the smaller ECSA measured for the PEI-coated electrodes.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\subsubsection{Effect of the Polymer coating}
-
-%This section compares the cyclic voltammetry profiles obtained for bare-gold electrodes with those obtained after deposition of PAA or PEI coatings. Additional reference datasets acquired using bare-gold and polymer-coated electrodes were included in the comparison. However, the CV measurements required for electrode-specific ECSA determination were not available for all reference datasets. Therefore, estimated ECSA values were used to normalize the corresponding current data. For the bare-gold reference datasets, the ECSA values were estimated from the available ECSA measurements for the four gold electrodes as arithmetic mean value. For the polymer-coated reference electrodes, the ECSA values were estimated by applying the average percentage decrease observed after PAA or PEI deposition to the corresponding bare-gold ECSA. The average percentage decreases were calculated as arithmetic mean value from the results presented in Figures~\ref{fig:ECSA_comparison_fosfato} and \ref{fig:ECSA_comparison_cloruro}. The resulting estimated ECSA values are reported in Table~\ref{tab:ECSA_average}.
+Inoltre, si possono anche aggiungere le tabelle: 
 
 \begin{table}[!htbp]
-    \centering 
-    \caption{Estimated ECSA values used to normalize the reference current data for the bare-gold, PAA-coated, and PEI-coated electrodes. All values are expressed in cm$^{2}$.} 
-    \label{tab:ECSA_average} 
-    \begin{tabular}{lccc} 
-        \toprule 
-        \textbf{Electrode} & \textbf{Bare Gold} & \textbf{PAA} & \textbf{PEI} \\ 
-        \midrule 
-        RDE1 & 0.3075 & 0.2643 & 0.2104 \\ 
-        RDE2 & 0.2715 & 0.2335 & 0.1858 \\ 
-        RDE3 & 0.3235 & 0.2780 & 0.2214 \\ 
-        Unlabelled & 0.4680 & 0.4022 & 0.3202 \\ 
-        \bottomrule 
-    \end{tabular} 
+    \centering
+    \caption{Tablla di esempio parametri del modello dual-mode per
+    \ce{CO2} e \ce{CH4}.}
+    \label{tab:dual_mode_parameters}
+
+    \renewcommand{\arraystretch}{1.3}
+
+    \begin{tabular}{lcccccc}
+        \toprule
+
+        & \multicolumn{4}{c}{\textbf{\ce{CO2}}}
+        & \multicolumn{2}{c}{\textbf{\ce{CH4}}} \\
+
+        \cmidrule(lr){2-5}
+        \cmidrule(lr){6-7}
+
+        \textbf{Materiale} & $\begin{array}{c} k_D \times 10^{2} \\
+        \mathrm{mmol\,g^{-1}\,bar^{-1}}
+        \end{array}$
+        &
+        $\begin{array}{c}
+        C'_H \times 10^{1} \\
+        \mathrm{mmol\,g^{-1}}
+        \end{array}$
+        &
+        $\begin{array}{c}
+        b \\
+        \mathrm{bar^{-1}}
+        \end{array}$
+        &
+        $R^2$
+        &
+        $\begin{array}{c}
+        k_D \times 10^{2} \\
+        \mathrm{mmol\,g^{-1}\,bar^{-1}}
+        \end{array}$
+        &
+        $R^2$
+        \\
+
+        \midrule
+
+        Fumasep\textsuperscript{\textregistered}
+        & $4.84 \pm 0.04$
+        & $2.42 \pm 0.18$
+        & $0.62 \pm 0.01$
+        & $0.991$
+        & $1.92 \pm 0.24$
+        & $0.841$ \\
+
+        Sustainion\textsuperscript{\textregistered}
+        & $6.19 \pm 0.24$
+        & $2.90 \pm 0.86$
+        & $0.63 \pm 0.11$
+        & $0.969$
+        & $3.10 \pm 0.12$
+        & $0.963$ \\
+
+        \bottomrule
+    \end{tabular}
 \end{table}
 
-%The ECSA values reported in Table~\ref{tab:ECSA_average} were used to normalize the current data for the reference datasets for which an electrode-specific ECSA measurement was unavailable. Consequently, the resulting current densities are estimated values.
-
-\begin{figure}[!htbp]
-    \centering 
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/12_CV_PAA_vs_bare_gold_highV.png} 
-        \caption{}%\textbf{(a)}} 
-    \end{subfigure} 
-
-    \hfill 
-    
-    \begin{subfigure}{0.49\textwidth} 
-        \centering 
-        \includegraphics[width=\linewidth]{IMAGE/13_CV_PEI_vs_bare_gold_highV.png} 
-        \caption{}%\textbf{(b)}} 
-    \end{subfigure} 
-    \caption{Comparison of cyclic voltammograms recorded in the extended potential domain, from 0 to $-1.0$~V, using an electrode rotation rate of 2000~rpm. The measurements were performed in phosphate-buffered electrolyte at pH~7.2 under different gas and electrode-coating conditions. For the PAA- and PEI-coated electrodes tested under \ce{CO2}, the current densities were normalized using the ECSA values experimentally determined after the CV measurements. For the bare-gold and unbubbled reference datasets, the currents were normalized using the estimated ECSA values reported in Table~\ref{tab:ECSA_average}. Up to three cycles are reported for each electrode, with increasing color intensity from the first to the third cycle. Panel \textbf{(a)} compares the PAA-coated electrodes with the bare-gold reference electrodes, whereas panel \textbf{(b)} compares the PEI-coated electrodes tested under \ce{CO2} with the bare-gold and unbubbled PEI-coated reference electrodes.
-    } 
-    \label{fig:altro_plot} 
-\end{figure}
-
-%Figure~\ref{fig:altro_plot} presents the CV profiles obtained in phosphate-buffered electrolyte at pH~7.2 within the extended potential domain and at an electrode rotation rate of 2000~rpm. For the PAA- and PEI-coated electrodes tested under \ce{CO2}, the current densities were normalized using the ECSA values experimentally determined after the electrochemical measurements and previously discussed in Figures~\ref{fig:ECSA_comparison_fosfato} and \ref{fig:ECSA_comparison_cloruro}. The bare-gold and unbubbled polymer-coated reference datasets were instead normalized using the estimated ECSA values reported in Table~\ref{tab:ECSA_average}. As shown in Figure~\ref{fig:altro_plot} panel \textbf{(a)}, the PAA-coated electrodes tested under \ce{CO2} did not exhibit a consistent increase in cathodic current density relative to all bare-gold reference profiles. The response varied among electrodes, and the available data do not provide clear evidence that the PAA coating enhanced the cathodic electrochemical response under the investigated conditions. In contrast, Figure~\ref{fig:altro_plot} panel \textbf{(b)} shows that the PEI-coated electrodes tested under \ce{CO2} exhibited larger current densities than the bare-gold reference electrodes. The unbubbled PEI-coated electrodes showed intermediate current densities between those of the bare-gold electrodes and the PEI-coated electrodes tested under \ce{CO2}. 
 
 
 
@@ -506,10 +272,7 @@ The ECSA-normalized current density was calculated as
 
 
 
-
-
-\subsection{NMR Spectroscopy Results}
-
+\subsection{Isoterme di \ce{H2O}}
 
 
 
@@ -521,7 +284,17 @@ The ECSA-normalized current density was calculated as
 
 
 
+\subsubsection{Solubilità \ce{H2O}}
 
+
+
+
+
+
+
+
+
+\subsubsection{Diffusività \ce{H2O}}
 
 
 
@@ -559,15 +332,17 @@ The ECSA-normalized current density was calculated as
 
 
 
+% ==========================================
+% BIBLIOGRAPHY
+% ==========================================
 
+\bibliographystyle{elsarticle-num}
+\bibliography{cas-refs}
 
+% ==========================================
+% APPENDIX
+% ==========================================
 
-
-
-\appendix 
-
-\section{Additional NMR Spectra} 
-
-\section{Additional Electrochemical Measurements} 
+\appendix
 
 \end{document}
