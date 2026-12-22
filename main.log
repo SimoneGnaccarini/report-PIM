@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.26)  21 DEC 2026 15:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.26)  22 DEC 2026 15:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -847,7 +847,7 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
 (Font)              scaled to size 9.0pt on input line 40.
  (./main.toc
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.1pt on input line 6.
+(Font)              scaled to size 6.1pt on input line 7.
 )
 \tf@toc=\write5
 \openout5 = `main.toc'.
@@ -873,16 +873,11 @@ File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
 )
 LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
 (Font)              scaled to size 10.95pt on input line 78.
-<IMAGE/01_chemical_formula.png, id=63, 483.8075pt x 166.6225pt>
+<IMAGE/01_chemical_formula.png, id=68, 483.8075pt x 166.6225pt>
 File: IMAGE/01_chemical_formula.png Graphic file (type png)
 <use IMAGE/01_chemical_formula.png>
-Package pdftex.def Info: IMAGE/01_chemical_formula.png  used on input line 99.
+Package pdftex.def Info: IMAGE/01_chemical_formula.png  used on input line 87.
 (pdftex.def)             Requested size: 334.60272pt x 115.24168pt.
-
-
-[2
-
-{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc} <./IMAGE/01_chemical_formula.png>]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
 (Font)              scaled to size 8.0pt on input line 163.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
@@ -892,12 +887,12 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\mhchem@cee' on input line 163.
 
-<IMAGE/02_solubility_PIM.png, id=86, 569.7285pt x 426.1521pt>
+<IMAGE/02_solubility_PIM.png, id=74, 569.7285pt x 426.1521pt>
 File: IMAGE/02_solubility_PIM.png Graphic file (type png)
 <use IMAGE/02_solubility_PIM.png>
 Package pdftex.def Info: IMAGE/02_solubility_PIM.png  used on input line 171.
 (pdftex.def)             Requested size: 234.22556pt x 175.19817pt.
-<IMAGE/03_diffusivity_PIM.png, id=87, 570.51143pt x 425.73053pt>
+<IMAGE/03_diffusivity_PIM.png, id=75, 570.51143pt x 425.73053pt>
 File: IMAGE/03_diffusivity_PIM.png Graphic file (type png)
 <use IMAGE/03_diffusivity_PIM.png>
 Package pdftex.def Info: IMAGE/03_diffusivity_PIM.png  used on input line 179.
@@ -942,4 +937,75 @@ LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
 (Font)              scaled to size 5.5pt on input line 182.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
 (Font)              scaled to size 9.0pt on input line 182.
-LaTeX Font Info:    Fon
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 6.6pt on input line 182.
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 5.5pt on input line 182.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 9.0pt on input line 182.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 6.6pt on input line 182.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 5.5pt on input line 182.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 6.6pt on input line 182.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 5.5pt on input line 182.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 8.0pt on input line 201.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 6.1pt on input line 201.
+LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
+(Font)              scaled to size 8.0pt on input line 233.
+
+
+[2
+
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc} <./IMAGE/01_chemical_formula.png>]
+
+[3 <./IMAGE/02_solubility_PIM.png> <./IMAGE/03_diffusivity_PIM.png>]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\mhchem@cee' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\mhchem@cee' on input line 291.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\mhchem@cee' on input line 301.
+
+(./main.bbl
+LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 10.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/newtx/t1ntxtt.fd
+File: t1ntxtt.fd 2012/04/20 v3.1
+)
+LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
+(Font)              scaled to size 10.95pt on input line 10.
+)
+
+[4] (./main.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2020/03/25>
+ ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: A41D29D74CF197922E4C16B248A2098E;1450.
+ ) 
+Here is how much of TeX's memory you used:
+ 18229 strings out of 473190
+ 285140 string characters out of 5715799
+ 701750 words of memory out of 5000000
+ 41165 multiletter control sequences out of 15000+600000
+ 660219 words of font info for 163 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 83i,17n,131p,2063b,779s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on main.pdf (4 pages, 2225233 bytes).
+PDF statistics:
+ 162 PDF objects out of 1000 (max. 8388607)
+ 128 compressed objects within 2 object streams
+ 22 named destinations out of 1000 (max. 500000)
+ 104 words of extra memory for PDF output out of 10000 (max. 10000000)
+

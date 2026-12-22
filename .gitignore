@@ -25,6 +25,7 @@
 *.gls
 *.ist
 *.spl
+*.pdf
 
 # macOS
 .DS_Store
