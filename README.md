@@ -250,3 +250,158 @@ A Git tag identifies a particular commit. A GitHub Release is optional and can b
 
 **Simone Gnaccarini**  
 University of Bologna
+
+## 10. Troubleshooting Git Push Errors (macOS and Windows)
+
+When attempting to push local commits to GitHub, Git may return the following error:
+
+```text
+error: RPC failed; HTTP 401 curl 56 The requested URL returned error: 401
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+```
+
+This error may occur even when GitHub authentication is successful and the remote repository is correctly configured.
+
+In our case, the issue was resolved by configuring Git to use HTTP/1.1 and increasing the HTTP POST buffer to 10 MiB.
+
+**Note:** These two settings were applied together, so it was not possible to determine which one was responsible for resolving the issue.
+
+### 10.1 Solution for macOS
+
+Open Terminal or the integrated terminal in Visual Studio Code.
+
+Navigate to the local repository directory:
+
+```bash
+cd /path/to/report-PIM
+```
+
+**Step 1. Configure Git to use HTTP/1.1:**
+
+```bash
+git config --local http.version HTTP/1.1
+```
+
+**Step 2. Increase the HTTP POST buffer to 10 MiB:**
+
+```bash
+git config --local http.postBuffer 10485760
+```
+
+These settings are saved in the local `.git/config` file.
+
+**Step 3. Push the commits to GitHub:**
+
+```bash
+git push origin main
+```
+
+Alternatively, use the **Sync Changes** button in Visual Studio Code.
+
+### 10.2 Solution for Windows
+
+Open PowerShell or the integrated terminal in Visual Studio Code.
+
+Navigate to the local repository directory:
+
+```powershell
+cd "C:\path\to\report-PIM"
+```
+
+**Step 1. Configure Git to use HTTP/1.1:**
+
+```powershell
+git config --local http.version HTTP/1.1
+```
+
+**Step 2. Increase the HTTP POST buffer to 10 MiB:**
+
+```powershell
+git config --local http.postBuffer 10485760
+```
+
+**Step 3. Push the commits to GitHub:**
+
+```powershell
+git push origin main
+```
+
+Alternatively, use the **Sync Changes** button in Visual Studio Code.
+
+### 10.3 Verify the Git Configuration
+
+The following commands work on both macOS and Windows.
+
+Check the configured HTTP version:
+
+```bash
+git config --get http.version
+```
+
+Expected output:
+
+```text
+HTTP/1.1
+```
+
+Check the HTTP POST buffer:
+
+```bash
+git config --get http.postBuffer
+```
+
+Expected output:
+
+```text
+10485760
+```
+
+### 10.4 Verify That the Push Was Successful
+
+After pushing the commits, check the repository status:
+
+```bash
+git status
+```
+
+A successful synchronization should return:
+
+```text
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+To verify that the latest local commit has been uploaded to GitHub, compare:
+
+```bash
+git rev-parse HEAD
+```
+
+with:
+
+```bash
+git ls-remote --heads origin main
+```
+
+If both commands return the same commit hash, the latest local commit is present on the remote `main` branch.
+
+### 10.5 Important Notes
+
+- The `--local` option applies the settings only to the current repository.
+- These settings remain active for subsequent Git operations, including those performed through Visual Studio Code.
+- The commands work on both macOS and Windows.
+- The configuration does not modify project files, commits, or Git history.
+- These settings address potential HTTP transfer compatibility issues but do not resolve all HTTP 401 errors.
+- If Git reports `Could not resolve host: github.com`, check the network connection and DNS configuration before attempting another push.
+- If authentication fails, verify your GitHub credentials using GitHub CLI or Git Credential Manager.
+
+To remove the local HTTP settings, run:
+
+```bash
+git config --local --unset http.version
+git config --local --unset http.postBuffer
+```
